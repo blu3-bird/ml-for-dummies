@@ -5,7 +5,7 @@ joblib==1.6.0
 kiwisolver==1.5.1
 matplotlib==3.11.1
 numpy==2.5.2
-packaging==26.3
+packaging==26.4
 pandas==3.0.6
 pillow==13.0.0
 pyparsing==3.3.2
